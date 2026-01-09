@@ -1,0 +1,70 @@
+:root{
+    --colorPrimario:#bcbec0;
+    --colorsecundario:#ffffff;
+    --colorcomplementario:#fcdf61;
+}
+
+body{
+background: url(fondo1.jpeg);
+font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    background: rgb(204, 224, 247);
+    max-width: 900px;
+    margin: 0 auto;
+
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    background-color: var(--colorPrimario);
+}
+nav a{
+    color: var(--colorsecundario);
+    padding: 5px;
+    text-decoration: none;
+}
+nav a:hover{
+    background: var(--colorcomplementario);
+}
+.slogan{
+    color: #5e5c5c;;
+}
+
+img{
+    max-width: 100%;
+    ;
+}
+.text-center{
+    text-align: center;
+}
+
+
+.gallery{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    padding: 16px;
+
+}
+
+.gallery div{
+    text-align: center;
+}
+
+.gallery div img{
+    border: 3px solid var(--colorcomplementario);
+    border-radius: 16px;
+}
+.button{
+    color: #5e5c5c;
+    padding: 10px;
+    text-decoration: none;
+}
+footer{
+    background: #000;
+    color: #bcbec0;
+    padding: 20px;
+}

@@ -1,0 +1,22 @@
+body{background: url(fondo3.jpeg);
+     
+}
+.container{
+    background: #fff7f7;
+    max-width: 900px;
+    margin: 0 auto;
+
+}
+
+p{
+    color: rgb(97, 73, 68);
+}
+a{
+    color: #0a9df1;
+}
+.text-center{
+    text-align: center;
+}
+li{
+    color: rgb(255, 157, 222);
+}
